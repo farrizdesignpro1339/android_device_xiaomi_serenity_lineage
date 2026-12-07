@@ -621,8 +621,8 @@ vendor/lib64/vkengine.unisoc.so
 
 # DRM
 vendor/apex/com.google.android.widevine.nonupdatable.apex
-vendor/bin/hw/android.hardware.drm-service-lazy.clearkey
-vendor/etc/init/android.hardware.drm-service-lazy.clearkey.rc
+# DROPPED: platform builds this service, stock copy collided at build time (was: vendor/bin/hw/android.hardware.drm-service-lazy.clearkey )
+# DROPPED: platform builds this service, stock copy collided at build time (was: vendor/etc/init/android.hardware.drm-service-lazy.clearkey.rc )
 vendor/lib64/mediacas/libclearkeycasplugin.so
 vendor/lib64/mediadrm/libdrmclearkeyplugin.so
 
@@ -648,11 +648,11 @@ vendor/etc/init/android.hardware.gatekeeper-service.trusty.rc
 vendor/lib64/hw/gps.default.so
 
 # Health
-vendor/bin/hw/android.hardware.health-service.example
+# DROPPED: platform builds this service, stock copy collided at build time (was: vendor/bin/hw/android.hardware.health-service.example )
 vendor/bin/hw/vendor.xiaomi.hardware.micharge-service
-vendor/etc/init/android.hardware.health-service.example.rc
+# DROPPED: platform builds this service, stock copy collided at build time (was: vendor/etc/init/android.hardware.health-service.example.rc )
 vendor/etc/init/vendor.xiaomi.hardware.micharge-service.rc
-vendor/etc/vintf/manifest/android.hardware.health-service.example.xml
+# DROPPED: platform builds this service, stock copy collided at build time (was: vendor/etc/vintf/manifest/android.hardware.health-service.example.xml )
 vendor/etc/vintf/manifest/vendor.xiaomi.hardware.micharge-service.xml
 vendor/lib64/vendor.xiaomi.hardware.micharge-V1-ndk.so
 
@@ -706,7 +706,7 @@ vendor/lib64/qogirl6/libvdspservice.so;SYMLINK=vendor/lib64/libvdspservice.so
 vendor/etc/init/vendor.xiaomi.hardware.mtdservice-trustyservice.rc
 
 # Power
-vendor/bin/hw/android.hardware.power.stats-service.example
+# DROPPED: platform builds this service, stock copy collided at build time (was: vendor/bin/hw/android.hardware.power.stats-service.example )
 vendor/lib64/hw/power.default.so
 
 # Radio
@@ -725,8 +725,8 @@ vendor/lib64/libcppbor.so
 vendor/lib64/libkeymint.so
 
 # Sensors
-vendor/bin/hw/android.hardware.sensors-service.multihal
-vendor/etc/init/android.hardware.sensors-service-multihal.rc
+# DROPPED: platform builds this service, stock copy collided at build time (was: vendor/bin/hw/android.hardware.sensors-service.multihal )
+# DROPPED: platform builds this service, stock copy collided at build time (was: vendor/etc/init/android.hardware.sensors-service-multihal.rc )
 vendor/lib64/hw/sensors.unisoc.so
 vendor/lib64/libcamera2ndk_vendor.so
 vendor/lib64/libhidparser_sensor.so
@@ -1059,7 +1059,7 @@ vendor/etc/init/init.md.rc
 vendor/etc/init/ir-service-default.rc
 vendor/etc/init/miface.rc
 vendor/etc/init/phasecheckserver.rc
-vendor/etc/init/power.stats-default.rc
+# DROPPED: platform builds this service, stock copy collided at build time (was: vendor/etc/init/power.stats-default.rc )
 vendor/etc/init/prplmesh_bmlservice.rc
 vendor/etc/init/refnotify-default.rc
 vendor/etc/init/refnotify.rc
@@ -1827,7 +1827,7 @@ vendor/etc/vintf/manifest/connmgr-default.xml
 vendor/etc/vintf/manifest/fingerprint-default.xml
 vendor/etc/vintf/manifest/hdcp-default.xml
 vendor/etc/vintf/manifest/ifaa-default.xml
-vendor/etc/vintf/manifest/power.stats-default.xml
+# DROPPED: platform builds this service, stock copy collided at build time (was: vendor/etc/vintf/manifest/power.stats-default.xml )
 vendor/etc/vintf/manifest/prplmesh_bmlservice_default.xml
 vendor/etc/vintf/manifest/refnotify-default.xml
 vendor/etc/vintf/manifest/soter_default.xml

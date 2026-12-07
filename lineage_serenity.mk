@@ -6,8 +6,8 @@
 # Inherit from the device configuration
 $(call inherit-product, $(LOCAL_PATH)/device.mk)
 
-# The stock system is Android 17, the vendor is API 33
-PRODUCT_SHIPPING_API_LEVEL := 36
+# The phone launched on Android 15 (API 35), per the device spec sheet
+PRODUCT_SHIPPING_API_LEVEL := 35
 
 ## Device identifier, this must come after all inclusions
 PRODUCT_BRAND := xiaomi
@@ -21,6 +21,7 @@ PRODUCT_SYSTEM_DEFAULT_COUNTRY := US
 
 PRODUCT_GMS_CLIENTID_BASE := android-xiaomi-serenity
 
+# Fingerprint read from the stock A17.0.4.0.XGWMIXM vendor build props
 PRODUCT_BUILD_PROP_OVERRIDES += \
-    PRIVATE_BUILD_DESC="serenity-user 17 ... release-keys" \
-    BuildFingerprint=xiaomi/serenity/serenity:17/.../...:user/release-keys
+    PRIVATE_BUILD_DESC="serenity_p_global-user 17 CP2A.260605.016 A17.0.4.0.XGWMIXM release-keys" \
+    BuildFingerprint=POCO/serenity_p_global/serenity:17/CP2A.260605.016/A17.0.4.0.XGWMIXM:user/release-keys
