@@ -7,7 +7,7 @@
 $(call inherit-product, $(LOCAL_PATH)/device.mk)
 
 # The phone launched on Android 15 (API 35), per the device spec sheet
-PRODUCT_SHIPPING_API_LEVEL := 37
+PRODUCT_SHIPPING_API_LEVEL := 35
 
 ## Device identifier, this must come after all inclusions
 PRODUCT_BRAND := Xiaomi
