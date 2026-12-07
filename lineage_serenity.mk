@@ -10,16 +10,16 @@ $(call inherit-product, $(LOCAL_PATH)/device.mk)
 PRODUCT_SHIPPING_API_LEVEL := 37
 
 ## Device identifier, this must come after all inclusions
-PRODUCT_BRAND := xiaomi
+PRODUCT_BRAND := Xiaomi
 PRODUCT_DEVICE := serenity
-PRODUCT_MANUFACTURER := xiaomi
+PRODUCT_MANUFACTURER := Xiaomi
 PRODUCT_MODEL := Redmi A5
 PRODUCT_NAME := lineage_serenity
 
 PRODUCT_SYSTEM_DEFAULT_LANGUAGE := en-US
 PRODUCT_SYSTEM_DEFAULT_COUNTRY := US
 
-PRODUCT_GMS_CLIENTID_BASE := android-xiaomi-serenity
+PRODUCT_GMS_CLIENTID_BASE := android-Xiaomi-serenity
 
 # Fingerprint read from the stock A17.0.4.0.XGWMIXM vendor build props
 PRODUCT_BUILD_PROP_OVERRIDES += \
